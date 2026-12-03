@@ -3,42 +3,42 @@
   "posts": [
     {
       "index": "01",
-      "title": "I Build With AI. I’m Tired of How It’s Sold Online.",
-      "topic": "Artificial-intelligence · Ai-agent",
-      "url": "https://medium.com/@phoenixarjun007/i-build-with-ai-im-tired-of-how-it-s-sold-online-898c32240c36",
-      "read_time": "~11 min read",
+      "title": "How I Designed Orchestrix: A Distributed E-Commerce System from Scratch",
+      "topic": "Software-development · Software-architecture",
+      "url": "https://medium.com/@phoenixarjun007/how-i-designed-orchestrix-a-distributed-e-commerce-system-from-scratch-4a0c3f923dd4",
+      "read_time": "~12 min read",
       "platform": "Medium"
     },
     {
       "index": "02",
-      "title": "When Your Backend Starts Building a Workflow Engine",
-      "topic": "Backend & Systems · Architecture",
-      "url": "https://medium.com/@phoenixarjun007/when-your-backend-starts-building-a-workflow-engine-d0c7838af114",
-      "read_time": "~13 min read",
+      "title": "I Gave an AI Agent 240 Tools. Then I Questioned How It Was Using Them.",
+      "topic": "Ai-engineering · Ai-agent",
+      "url": "https://medium.com/@phoenixarjun007/i-gave-an-ai-agent-240-tools-then-i-questioned-how-it-was-using-them-6e3e1fa13bc4",
+      "read_time": "~12 min read",
       "platform": "Medium"
     },
     {
       "index": "03",
-      "title": "Think Beyond LLMs: Choosing the Right Model for the Right Job",
-      "topic": "Applied AI · Model Selection",
-      "url": "https://medium.com/@phoenixarjun007/think-beyond-llms-choosing-the-right-model-for-the-right-job-6a24e3ef0bf3",
-      "read_time": "~9 min read",
+      "title": "I Tried Combining Fraud Datasets. Here’s What Went Wrong",
+      "topic": "Artificial-intelligence · Data-science",
+      "url": "https://medium.com/@phoenixarjun007/i-tried-combining-fraud-datasets-heres-what-went-wrong-6b9067d41bb8",
+      "read_time": "~12 min read",
       "platform": "Medium"
     },
     {
       "index": "04",
-      "title": "Git at Agent Scale: What Anthropic’s Scion Really Teaches Us",
-      "topic": "Systems · Agent Scale",
-      "url": "https://medium.com/@phoenixarjun007/git-at-agent-scale-what-anthropics-scion-really-teaches-us-fa7bcfa09ade",
-      "read_time": "~9 min read",
+      "title": "When One Order Becomes Multiple Transactions: Inside a Saga-Based System.",
+      "topic": "Microservices · Software-engineering",
+      "url": "https://medium.com/@phoenixarjun007/when-one-order-becomes-multiple-transactions-inside-a-saga-based-system-b6eb6c676c9f",
+      "read_time": "~15 min read",
       "platform": "Medium"
     },
     {
       "index": "05",
-      "title": "From Prompts to Engineering Playbooks: Why I Built Agent Toolkit",
-      "topic": "Agent Engineering · Tooling",
-      "url": "https://medium.com/@phoenixarjun007/from-prompts-to-engineering-playbooks-why-i-built-agent-toolkit-efb3f6a7298e",
-      "read_time": "~3 min read",
+      "title": "I Build With AI. I’m Tired of How It’s Sold Online.",
+      "topic": "Artificial-intelligence · Ai-agent",
+      "url": "https://medium.com/@phoenixarjun007/i-build-with-ai-im-tired-of-how-it-s-sold-online-898c32240c36",
+      "read_time": "~11 min read",
       "platform": "Medium"
     }
   ]

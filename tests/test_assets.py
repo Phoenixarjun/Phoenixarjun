@@ -110,7 +110,6 @@ class EngineeringFocusAssetTests(unittest.TestCase):
         self.assertIn('Agent Toolkit', readme)
 
         # No unreleased / private project reveals
-        self.assertNotIn('Orchestrix', readme)
         self.assertNotIn('Vigilant', readme)
         self.assertNotIn('AIVON', readme)
 
