@@ -16,6 +16,24 @@
 </p>
 -->
 
+<!-- ==================== SECTION: ABOUT ME ==================== -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/show-about-me.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/show-about-me-light.svg">
+    <img src="./assets/headers/show-about-me.svg" width="100%" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/about-me.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sections/about-me-light.svg">
+    <img src="./assets/sections/about-me.svg"
+         alt="About Me — Naresh B A, Software Engineer at Prodapt"
+         width="100%" />
+  </picture>
+</p>
+
 <!-- ==================== SECTION 02: ENGINEERING FOCUS ==================== -->
 <!-- PROFILE:ENGINEERING-FOCUS:START -->
 <p align="center">
@@ -153,29 +171,29 @@
 </p>
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/i-build-with-ai-im-tired-of-how-it-s-sold-online-898c32240c36">
+  <a href="https://medium.com/@phoenixarjun007/how-i-designed-orchestrix-a-distributed-e-commerce-system-from-scratch-4a0c3f923dd4">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-01.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-01-light.svg">
-      <img src="./assets/writing/row-01.svg" alt="I Build With AI. I’m Tired of How It’s Sold Online." width="100%" />
+      <img src="./assets/writing/row-01.svg" alt="How I Designed Orchestrix: A Distributed E-Commerce System from Scratch" width="100%" />
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/when-your-backend-starts-building-a-workflow-engine-d0c7838af114">
+  <a href="https://medium.com/@phoenixarjun007/i-gave-an-ai-agent-240-tools-then-i-questioned-how-it-was-using-them-6e3e1fa13bc4">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-02.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-02-light.svg">
-      <img src="./assets/writing/row-02.svg" alt="When Your Backend Starts Building a Workflow Engine" width="100%" />
+      <img src="./assets/writing/row-02.svg" alt="I Gave an AI Agent 240 Tools. Then I Questioned How It Was Using Them." width="100%" />
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/think-beyond-llms-choosing-the-right-model-for-the-right-job-6a24e3ef0bf3">
+  <a href="https://medium.com/@phoenixarjun007/i-tried-combining-fraud-datasets-heres-what-went-wrong-6b9067d41bb8">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-03.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-03-light.svg">
-      <img src="./assets/writing/row-03.svg" alt="Think Beyond LLMs: Choosing the Right Model for the Right Job" width="100%" />
+      <img src="./assets/writing/row-03.svg" alt="I Tried Combining Fraud Datasets. Here’s What Went Wrong" width="100%" />
     </picture>
   </a>
 </p>

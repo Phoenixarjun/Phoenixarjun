@@ -1608,6 +1608,133 @@ def arcade_game_button(
 </svg>'''
 
 
+def about_me_card(theme: dict, is_light: bool = False, width: int = 1160) -> str:
+    """Generate authentic Titanium Hacker About Me section card (Mode A transparent root matching Engineering Focus)."""
+    h = 636
+
+    if is_light:
+        accent_col = "#3B6600"
+        text_col = "#11171A"
+        text_secondary = "#586A73"
+        editor_stroke = "#8EADB6"
+        gutter_border = "#D8DEE4"
+        line_num_col = "#8C959F"
+        badge_bg = "rgba(59, 102, 0, 0.08)"
+        badge_border = "rgba(59, 102, 0, 0.28)"
+        pill_card_stroke = "#8EADB6"
+        dot_col = "#8C959F"
+        grad_stop0 = "#FFFFFF"
+        grad_stop1 = "#E8EEF1"
+        grad_stop2 = "#DCE4E8"
+    else:
+        accent_col = "#B6FF3B"
+        text_col = "#EEF7EF"
+        text_secondary = "#8EADB6"
+        editor_stroke = "#42535C"
+        gutter_border = "#25353D"
+        line_num_col = "#607780"
+        badge_bg = "rgba(182, 255, 59, 0.08)"
+        badge_border = "rgba(182, 255, 59, 0.28)"
+        pill_card_stroke = "#42535C"
+        dot_col = "#42535C"
+        grad_stop0 = "#242F29"
+        grad_stop1 = "#11171A"
+        grad_stop2 = "#050809"
+
+    dots_svg = []
+    for row in range(3):
+        for col in range(12):
+            dx = 1010 + col * 9
+            dy = 24 + row * 8
+            dots_svg.append(f'<circle cx="{dx}" cy="{dy}" r="1.3" fill="{dot_col}"/>')
+
+    line_ys = [98, 126, 154, 182, 210, 238, 266, 294, 322, 350, 378, 406, 434]
+    gutter_lines = []
+    for idx, ly in enumerate(line_ys, 1):
+        num_str = f"{idx:02d}"
+        gutter_lines.append(
+            f'<text x="45" y="{ly}" font-family="\'JetBrains Mono\', Consolas, monospace" font-size="13.5" font-weight="600" fill="{line_num_col}" text-anchor="middle">{num_str}</text>'
+        )
+
+    compass_icon = f'''<g transform="translate(38, 505)" stroke="{accent_col}" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"/>
+      <polygon points="14 8 12.5 12.5 8 14 9.5 9.5" fill="{accent_col}" fill-opacity="0.35"/>
+    </g>'''
+
+    layers_icon = f'''<g transform="translate(608, 505)" stroke="{accent_col}" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 3 7 L 11 3 L 19 7 L 11 11 Z"/>
+      <path d="M 3 11 L 11 15 L 19 11"/>
+      <path d="M 3 15 L 11 19 L 19 15"/>
+    </g>'''
+
+    gid = "aboutPodGradLight" if is_light else "aboutPodGradDark"
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{h}" viewBox="0 0 {width} {h}" role="img" aria-label="About Me // Naresh B A">
+<title>About Me // Naresh B A</title>
+<defs>
+  <linearGradient id="{gid}" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="{grad_stop0}"/>
+    <stop offset="60%" stop-color="{grad_stop1}"/>
+    <stop offset="1" stop-color="{grad_stop2}"/>
+  </linearGradient>
+</defs>
+
+<!-- Mode A: Transparent outer canvas matching Engineering Focus -->
+<g id="background-alpha"><rect width="{width}" height="{h}" fill="none"/></g>
+
+<!-- Section Heading Area -->
+<rect x="20" y="16" width="5" height="28" rx="2" fill="{accent_col}"/>
+<text x="36" y="38" font-family="'Orbitron', system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="{text_col}" letter-spacing="-0.3">About Me</text>
+
+<g opacity="0.32">
+  {''.join(dots_svg)}
+</g>
+
+<!-- Contained Code Editor (Fit-to-content, gap removed) -->
+<rect x="20" y="60" width="1120" height="406" rx="12" fill="url(#{gid})" stroke="{editor_stroke}" stroke-width="1.2"/>
+
+<path d="M 20 78 L 20 60 L 38 60" fill="none" stroke="{accent_col}" stroke-width="1.8" opacity="0.85"/>
+<path d="M 1122 466 L 1140 466 L 1140 448" fill="none" stroke="{accent_col}" stroke-width="1.8" opacity="0.85"/>
+
+<line x1="72" y1="72" x2="72" y2="452" stroke="{gutter_border}" stroke-width="1"/>
+
+{''.join(gutter_lines)}
+
+<g font-family="'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="16.5">
+  <text x="90" y="98" font-weight="700" fill="{accent_col}"># About Me</text>
+
+  <text x="90" y="126" fill="{text_col}">I'm a <tspan fill="{accent_col}" font-weight="700">Software Engineer at Prodapt</tspan>, working on backend systems, distributed data pipelines,</text>
+  <text x="90" y="154" fill="{text_col}">and production infrastructure.</text>
+
+  <text x="90" y="210" fill="{text_col}">I'm particularly interested in what makes intelligent software reliable. Beyond integrating AI models,</text>
+  <text x="90" y="238" fill="{text_col}">I enjoy exploring the systems around them: <tspan fill="{text_secondary}">architecture, data flows, failure handling, observability,</tspan></text>
+  <text x="90" y="266" fill="{text_col}">and the engineering decisions that make software dependable.</text>
+
+  <text x="90" y="322" fill="{text_col}">Outside work, I build applied AI projects and open-source developer tools, experiment with new</text>
+  <text x="90" y="350" fill="{text_col}">engineering approaches, and write about the lessons and trade-offs behind them.</text>
+
+  <text x="90" y="406" fill="{text_col}">I'm the kind of engineer who wants to understand <tspan fill="{accent_col}" font-weight="700">why something works, what happens when it fails,</tspan></text>
+  <text x="90" y="434" font-weight="700" fill="{accent_col}">and how it can be designed better.<tspan fill="{text_secondary}" font-weight="400">_</tspan></text>
+</g>
+
+<!-- Bottom Two Pods (Matching Engineering Focus container styling & geometry) -->
+<rect x="20" y="484" width="550" height="134" rx="10" fill="url(#{gid})" stroke="{pill_card_stroke}" stroke-width="1.2"/>
+<rect x="34" y="498" width="196" height="36" rx="7" fill="{badge_bg}" stroke="{badge_border}" stroke-width="0.9"/>
+{compass_icon}
+<text x="72" y="521" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" fill="{text_col}">Currently exploring</text>
+<text x="36" y="560" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="{text_secondary}">Advanced backend patterns, AI-enabled systems, and more</text>
+<text x="36" y="588" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="{text_secondary}">reliable, observable architectures.</text>
+
+<rect x="590" y="484" width="550" height="134" rx="10" fill="url(#{gid})" stroke="{pill_card_stroke}" stroke-width="1.2"/>
+<rect x="604" y="498" width="196" height="36" rx="7" fill="{badge_bg}" stroke="{badge_border}" stroke-width="0.9"/>
+{layers_icon}
+<text x="642" y="521" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" fill="{text_col}">Engineering mindset</text>
+<text x="606" y="560" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="{text_secondary}">Build → Measure → Observe → Iterate to create intelligent,</text>
+<text x="606" y="588" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="{text_secondary}">resilient, and high-impact software systems.</text>
+
+</svg>'''
+
+
 def terminal_footer(profile: dict, theme: dict, width: int = 1160, is_light: bool = False) -> str:
     """Generate authentic Titanium Hacker terminal editorial footer (Mode A: transparent root)."""
     h = 70
