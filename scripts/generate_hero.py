@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reproducible Titanium Hacker GitHub profile hero V4 — Orbitron Typography Edition.
 
-Source image: assets/images/profile.png (user supplied).
+Source image: assets/images/Profile.png (user supplied).
 Outputs only SVGs, PNG previews and an optional GitHub-safe animated GIF. No remote assets.
 Typography: Google Fonts Orbitron (Black 900, Medium 500, Regular 400).
 Strict typography policy: silent fallbacks to Roboto or generic sans-serif are prohibited.
@@ -30,6 +30,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.boundsPen import BoundsPen
 
 ROOT = Path(__file__).resolve().parents[1]
+PROFILE_IMAGE = ROOT / 'assets/images/Profile.png'
 CONFIG = json.loads((ROOT / 'design/hero-config.json').read_text(encoding='utf-8'))
 COLORS = {
     'base': '#070B0C',
@@ -177,8 +178,7 @@ def defs():
 
 def portrait_dots():
     """Build the static dot-field matrix from the actual supplied portrait."""
-    img_path = ROOT / 'assets/images/profile.png'
-    raw = Image.open(img_path).convert('RGBA')
+    raw = Image.open(PROFILE_IMAGE).convert('RGBA')
     crop_box = CONFIG['portrait']['crop']
     cropped = raw.crop(crop_box).resize((int(P['width']), int(P['height'])), Image.Resampling.LANCZOS)
     gray = ImageOps.grayscale(cropped)
@@ -244,8 +244,7 @@ def frame():
 
 
 def portrait_image_rgba():
-    img_path = ROOT / 'assets/images/profile.png'
-    raw = Image.open(img_path).convert('RGBA')
+    raw = Image.open(PROFILE_IMAGE).convert('RGBA')
     crop_box = CONFIG['portrait']['crop']
     return raw.crop(crop_box).resize((int(P['width']), int(P['height'])), Image.Resampling.LANCZOS)
 
