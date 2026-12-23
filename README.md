@@ -74,7 +74,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/portfolio.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/projects/portfolio-light.svg">
-      <img src="./assets/projects/portfolio.svg" alt="NareshBA.dev — Portfolio" width="100%" />
+      <img src="./assets/projects/portfolio.svg" alt="Portfolio" width="100%" />
     </picture>
   </a>
 </p>

@@ -144,7 +144,7 @@ class EngineeringFocusAssetTests(unittest.TestCase):
         self.assertIn('Software Engineer @ Prodapt', hero_static)
         self.assertIn('AI Systems Engineer', hero_static)
 
-        self.assertIn('NareshBA.dev — Portfolio', readme)
+        self.assertIn('alt="Portfolio"', readme)
         self.assertIn('VIGILANT', readme)
         self.assertIn('Orchestrix', readme)
         self.assertIn('ContractGraph', readme)
