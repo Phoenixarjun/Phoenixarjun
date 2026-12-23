@@ -218,7 +218,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/atlas-animated.gif">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions/atlas-static-light.svg">
-    <img src="./assets/contributions/atlas-animated.gif" alt="Contribution Atlas: 317 contributions across 47 active days as an isometric 3D city" width="100%" />
+    <img src="./assets/contributions/atlas-animated.gif" alt="Contribution Atlas: 588 contributions across 95 active days as an isometric 3D city" width="100%" />
   </picture>
 </p>
 
