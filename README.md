@@ -171,29 +171,29 @@
 </p>
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/engineering-the-software-factory-knowledge-evals-and-continuous-improvement-2246151dfbf5">
+  <a href="https://medium.com/@phoenixarjun007/i-rebuilt-my-portfolio-the-hardest-part-wasnt-writing-the-code-62dd0fba51a0">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-01.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-01-light.svg">
-      <img src="./assets/writing/row-01.svg" alt="Engineering the Software Factory: Knowledge, Evals, and Continuous Improvement" width="100%" />
+      <img src="./assets/writing/row-01.svg" alt="I Rebuilt My Portfolio. The Hardest Part Wasn’t Writing the Code." width="100%" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://medium.com/@phoenixarjun007/engineering-the-software-factory-knowledge-evals-and-continuous-improvement-2246151dfbf5">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-02.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-02-light.svg">
+      <img src="./assets/writing/row-02.svg" alt="Engineering the Software Factory: Knowledge, Evals, and Continuous Improvement" width="100%" />
     </picture>
   </a>
 </p>
 <p align="center">
   <a href="https://medium.com/@phoenixarjun007/from-raw-transactions-to-real-time-fraud-predictions-the-machine-learning-behind-vigilant-d944a7a5c695">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-02.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-02-light.svg">
-      <img src="./assets/writing/row-02.svg" alt="From Raw Transactions to Real-Time Fraud Predictions: The Machine Learning Behind Vigilant" width="100%" />
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://medium.com/@phoenixarjun007/designing-a-real-time-fraud-detection-system-from-scratch-the-architecture-behind-vigilant-6da7bf5a6294">
-    <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-03.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-03-light.svg">
-      <img src="./assets/writing/row-03.svg" alt="Designing a Real-Time Fraud Detection System from Scratch: The Architecture Behind Vigilant" width="100%" />
+      <img src="./assets/writing/row-03.svg" alt="From Raw Transactions to Real-Time Fraud Predictions: The Machine Learning Behind Vigilant" width="100%" />
     </picture>
   </a>
 </p>
