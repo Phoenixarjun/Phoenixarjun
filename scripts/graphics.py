@@ -30,6 +30,11 @@ except (ModuleNotFoundError, ImportError):
     except (ModuleNotFoundError, ImportError):
         from .contractgraph_visual import graph_svg
 
+try:
+    from scripts.featured_project_visuals import VISUALS, project_visual
+except ModuleNotFoundError:
+    from featured_project_visuals import VISUALS, project_visual
+
 _ROOT = Path(__file__).resolve().parents[1]
 _VENDOR_DIR = _ROOT / "assets" / "stack" / "vendor"
 
@@ -670,11 +675,11 @@ def project_card(p: dict, theme: dict, idx: int, width: int = 1160, is_light: bo
     for dy, dline in zip(line_y_coords, desc_lines):
         body.append(txt(145, dy, dline, size=14.5, color=t['muted'], weight=400) + '\n')
 
-    # Tech Stack (Positioned at y=166 above the lower technical shelf line)
+    # Tech Stack (Positioned at y=161 with clearance above the lower technical shelf line)
     tech_tags = p.get('technologies', [])
-    bullet = f'<tspan fill="{t["accent"]}">  ·  </tspan>'
+    bullet = f'<tspan fill="{t["accent"]}"> · </tspan>'
     tech_str = bullet.join(E(tag) for tag in tech_tags)
-    body.append(f'<text x="145" y="166" font-family="\'JetBrains Mono\', Consolas, monospace" font-size="14" font-weight="500" fill="{t["text"]}">{tech_str}</text>\n')
+    body.append(f'<text x="145" y="161" font-family="\'JetBrains Mono\', Consolas, monospace" font-size="14" font-weight="500" fill="{t["text"]}">{tech_str}</text>\n')
 
     # Stepped Technical Shelf Line above 'View on GitHub ↗'
     # Runs horizontally under tech stack (y=184), chamfers up-right at 45° (x=485..501, y=184..168),
@@ -687,7 +692,7 @@ def project_card(p: dict, theme: dict, idx: int, width: int = 1160, is_light: bo
     cta_y = 191
     body.append(
         f'<text x="{cta_x}" y="{cta_y}" font-family="\'JetBrains Mono\', Consolas, monospace" font-size="14.5" font-weight="650" fill="{t["accent"]}">'
-        f'View on GitHub ↗</text>\n'
+        f'{E(p.get("cta_label", "View on GitHub ↗"))}</text>\n'
     )
 
     # Right Zone: Subtle framed container for architecture diagram (centered vertically at y=24)
@@ -698,7 +703,9 @@ def project_card(p: dict, theme: dict, idx: int, width: int = 1160, is_light: bo
 
     # Embed specialized architecture / workflow diagram based on project slug
     slug = p.get('slug', '')
-    if slug == 'architecture-as-memory':
+    if slug in VISUALS:
+        body.append(project_visual(slug, theme, is_light=is_light, embedded=True))
+    elif slug == 'architecture-as-memory':
         body.append(visual_aam(theme, is_light=is_light, standalone=False))
     elif slug == 'promptnova':
         body.append(visual_promptnova(theme, is_light=is_light, standalone=False))
