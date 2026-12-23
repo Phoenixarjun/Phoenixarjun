@@ -171,29 +171,29 @@
 </p>
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/how-i-designed-orchestrix-a-distributed-e-commerce-system-from-scratch-4a0c3f923dd4">
+  <a href="https://medium.com/@phoenixarjun007/i-rebuilt-my-portfolio-the-hardest-part-wasnt-writing-the-code-62dd0fba51a0">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-01.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-01-light.svg">
-      <img src="./assets/writing/row-01.svg" alt="How I Designed Orchestrix: A Distributed E-Commerce System from Scratch" width="100%" />
+      <img src="./assets/writing/row-01.svg" alt="I Rebuilt My Portfolio. The Hardest Part Wasn’t Writing the Code." width="100%" />
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/i-gave-an-ai-agent-240-tools-then-i-questioned-how-it-was-using-them-6e3e1fa13bc4">
+  <a href="https://medium.com/@phoenixarjun007/engineering-the-software-factory-knowledge-evals-and-continuous-improvement-2246151dfbf5">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-02.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-02-light.svg">
-      <img src="./assets/writing/row-02.svg" alt="I Gave an AI Agent 240 Tools. Then I Questioned How It Was Using Them." width="100%" />
+      <img src="./assets/writing/row-02.svg" alt="Engineering the Software Factory: Knowledge, Evals, and Continuous Improvement" width="100%" />
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://medium.com/@phoenixarjun007/i-tried-combining-fraud-datasets-heres-what-went-wrong-6b9067d41bb8">
+  <a href="https://medium.com/@phoenixarjun007/from-raw-transactions-to-real-time-fraud-predictions-the-machine-learning-behind-vigilant-d944a7a5c695">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/writing/row-03.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/writing/row-03-light.svg">
-      <img src="./assets/writing/row-03.svg" alt="I Tried Combining Fraud Datasets. Here’s What Went Wrong" width="100%" />
+      <img src="./assets/writing/row-03.svg" alt="From Raw Transactions to Real-Time Fraud Predictions: The Machine Learning Behind Vigilant" width="100%" />
     </picture>
   </a>
 </p>
@@ -218,7 +218,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/atlas-animated.gif">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions/atlas-static-light.svg">
-    <img src="./assets/contributions/atlas-animated.gif" alt="Contribution Atlas: 208 contributions across 37 active days as an isometric 3D city" width="100%" />
+    <img src="./assets/contributions/atlas-animated.gif" alt="Contribution Atlas: 317 contributions across 47 active days as an isometric 3D city" width="100%" />
   </picture>
 </p>
 

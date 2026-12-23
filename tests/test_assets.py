@@ -8,6 +8,46 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'assets' / 'engineering-focus'
 
+BLOG_START = '<!-- BLOG-POST-LIST:START -->'
+BLOG_END = '<!-- BLOG-POST-LIST:END -->'
+PUBLIC_VIGILANT_ARTICLES = (
+    (
+        'https://medium.com/@phoenixarjun007/from-raw-transactions-to-real-time-fraud-predictions-the-machine-learning-behind-vigilant-d944a7a5c695',
+        'From Raw Transactions to Real-Time Fraud Predictions: The Machine Learning Behind Vigilant',
+    ),
+    (
+        'https://medium.com/@phoenixarjun007/designing-a-real-time-fraud-detection-system-from-scratch-the-architecture-behind-vigilant-6da7bf5a6294',
+        'Designing a Real-Time Fraud Detection System from Scratch: The Architecture Behind Vigilant',
+    ),
+)
+
+
+def without_approved_vigilant_rows(readme):
+    if readme.count(BLOG_START) != 1 or readme.count(BLOG_END) != 1:
+        return readme
+    head, _, tail = readme.partition(BLOG_START)
+    writing, end, rest = tail.partition(BLOG_END)
+    if not end:
+        return readme
+
+    for url, title in PUBLIC_VIGILANT_ARTICLES:
+        for slot in range(1, 4):
+            asset = f'./assets/writing/row-{slot:02d}'
+            row = (
+                '\n<p align="center">\n'
+                f'  <a href="{url}">\n'
+                '    <picture>\n'
+                f'      <source media="(prefers-color-scheme: dark)" srcset="{asset}.svg">\n'
+                f'      <source media="(prefers-color-scheme: light)" srcset="{asset}-light.svg">\n'
+                f'      <img src="{asset}.svg" alt="{title}" width="100%" />\n'
+                '    </picture>\n'
+                '  </a>\n'
+                '</p>'
+            )
+            writing = writing.replace(row, '', 1)
+
+    return head + BLOG_START + writing + BLOG_END + rest
+
 
 class EngineeringFocusAssetTests(unittest.TestCase):
     def test_svg_assets_parse(self):
