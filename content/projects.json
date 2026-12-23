@@ -1,46 +1,71 @@
 {
   "flagship": [
     {
-      "slug": "architecture-as-memory",
-      "name": "Architecture-as-Memory",
-      "short_name": "AAM",
+      "slug": "portfolio",
+      "name": "NareshBA.dev — Portfolio",
+      "short_name": "PORTFOLIO",
       "number": "01",
-      "category": "Developer Infrastructure",
-      "description": "Local-first architectural memory for AI-assisted development. Models system boundaries through declarative YAML, visualizes repository topology, and validates architectural relationships through CLI workflows.",
+      "category": "Full-Stack & Cloud Architecture",
+      "description": "An engineering portfolio with separate content and API layers. Uses Next.js incremental regeneration, a Fastify backend, and AI-powered features with a cost-conscious cloud architecture.",
       "technologies": [
         "TypeScript",
-        "Node.js",
-        "YAML",
-        "CLI"
+        "Next.js",
+        "Fastify",
+        "Vercel",
+        "Render"
       ],
-      "github_url": "https://github.com/Phoenixarjun/architecture-as-memory",
-      "url": "https://github.com/Phoenixarjun/architecture-as-memory",
-      "visual": "assets/projects/visuals/aam-topology.svg",
+      "url": "https://nareshba.dev",
+      "cta_label": "Visit Portfolio ↗",
+      "visual": "assets/projects/visuals/portfolio-delivery.svg",
       "featured": true
     },
     {
-      "slug": "promptnova",
-      "name": "PromptNova",
-      "short_name": "PN",
+      "slug": "vigilant",
+      "name": "VIGILANT",
+      "short_name": "VG",
       "number": "02",
-      "category": "Applied AI",
-      "description": "An AI prompt-engineering workbench for transforming raw intent into structured prompts. Combines agent refinement workflows, multi-perspective evaluation, and an interactive interface for developing and testing prompts.",
+      "category": "Applied AI & Risk Engineering",
+      "description": "Real-time fraud detection and risk orchestration. Routes transactions to tenant-specific ONNX models, combines feature and rule services, and closes the loop with investigator feedback and drift monitoring.",
       "technologies": [
+        "Java",
+        "Spring Boot",
+        "Go",
         "Python",
         "FastAPI",
-        "LangGraph",
-        "Next.js"
+        "ONNX",
+        "Redpanda"
       ],
-      "github_url": "https://github.com/Phoenixarjun/PromptNova",
-      "url": "https://github.com/Phoenixarjun/PromptNova",
-      "visual": "assets/projects/visuals/promptnova-workflow.svg",
+      "github_url": "https://github.com/Phoenixarjun/VIGILANT",
+      "url": "https://github.com/Phoenixarjun/VIGILANT",
+      "visual": "assets/projects/visuals/vigilant-model-routing.svg",
+      "featured": true
+    },
+    {
+      "slug": "orchestrix",
+      "name": "Orchestrix",
+      "short_name": "OX",
+      "number": "03",
+      "category": "Distributed Systems & Backend Engineering",
+      "description": "Distributed e-commerce and support platform exploring data consistency and failure recovery. Implements orchestrated Sagas, transactional outbox and CDC, CQRS, and event-driven workflows.",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Go",
+        "Python",
+        "FastAPI",
+        "Redpanda",
+        "Kubernetes"
+      ],
+      "github_url": "https://github.com/Phoenixarjun/orchestrix",
+      "url": "https://github.com/Phoenixarjun/orchestrix",
+      "visual": "assets/projects/visuals/orchestrix-order-saga.svg",
       "featured": true
     },
     {
       "slug": "contractgraph",
       "name": "ContractGraph",
       "short_name": "CG",
-      "number": "03",
+      "number": "04",
       "category": "Agent Workflow Engineering",
       "description": "Claude Code-native contract-driven workflows. Compiles context and JSON Schema contracts into scoped agent DAGs, with independent verification gates and targeted node repair.",
       "technologies": [
@@ -52,24 +77,6 @@
       "github_url": "https://github.com/Phoenixarjun/ContractGraph",
       "url": "https://github.com/Phoenixarjun/ContractGraph",
       "visual": "assets/projects/visuals/contractgraph-dag.svg",
-      "featured": true
-    },
-    {
-      "slug": "credflow",
-      "name": "CredFlow",
-      "short_name": "CF",
-      "number": "04",
-      "category": "Backend & Product Engineering",
-      "description": "A full-stack telecom billing and collections application with automated dunning rules, invoice workflows, and role-based operational dashboards. Integrates Spring Boot services, relational persistence, and AI-assisted features.",
-      "technologies": [
-        "Java",
-        "Spring Boot",
-        "React",
-        "MySQL"
-      ],
-      "github_url": "https://github.com/Phoenixarjun/CredFlow",
-      "url": "https://github.com/Phoenixarjun/CredFlow",
-      "visual": "assets/projects/visuals/credflow-collections.svg",
       "featured": true
     }
   ],

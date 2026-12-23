@@ -70,20 +70,29 @@
   </picture>
 </p>
 <p align="center">
-  <a href="https://github.com/Phoenixarjun/architecture-as-memory">
+  <a href="https://nareshba.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/architecture-as-memory.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/architecture-as-memory-light.svg">
-      <img src="./assets/projects/architecture-as-memory.svg" alt="Architecture-as-Memory" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/portfolio.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/portfolio-light.svg">
+      <img src="./assets/projects/portfolio.svg" alt="NareshBA.dev — Portfolio" width="100%" />
     </picture>
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/Phoenixarjun/PromptNova">
+  <a href="https://github.com/Phoenixarjun/VIGILANT">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/promptnova.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/promptnova-light.svg">
-      <img src="./assets/projects/promptnova.svg" alt="PromptNova" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/vigilant.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/vigilant-light.svg">
+      <img src="./assets/projects/vigilant.svg" alt="VIGILANT" width="100%" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Phoenixarjun/orchestrix">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/orchestrix.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/orchestrix-light.svg">
+      <img src="./assets/projects/orchestrix.svg" alt="Orchestrix" width="100%" />
     </picture>
   </a>
 </p>
@@ -93,15 +102,6 @@
       <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/contractgraph.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/projects/contractgraph-light.svg">
       <img src="./assets/projects/contractgraph.svg" alt="ContractGraph" width="100%" />
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Phoenixarjun/CredFlow">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/credflow.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/credflow-light.svg">
-      <img src="./assets/projects/credflow.svg" alt="CredFlow" width="100%" />
     </picture>
   </a>
 </p>

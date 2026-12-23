@@ -144,41 +144,14 @@ class EngineeringFocusAssetTests(unittest.TestCase):
         self.assertIn('Software Engineer @ Prodapt', hero_static)
         self.assertIn('AI Systems Engineer', hero_static)
 
-        self.assertIn('Architecture-as-Memory', readme)
-        self.assertIn('PromptNova', readme)
-        self.assertIn('CredFlow', readme)
+        self.assertIn('NareshBA.dev — Portfolio', readme)
+        self.assertIn('VIGILANT', readme)
+        self.assertIn('Orchestrix', readme)
+        self.assertIn('ContractGraph', readme)
         self.assertIn('Agent Toolkit', readme)
 
         # No unreleased / private project reveals
-        self.assertNotIn('vigilant', without_approved_vigilant_rows(readme).casefold())
         self.assertNotIn('AIVON', readme)
-
-    def test_private_project_check_allows_only_approved_writing_rows(self):
-        from scripts import build
-
-        posts = [
-            {'url': url, 'title': title}
-            for url, title in PUBLIC_VIGILANT_ARTICLES
-        ]
-        profile = build.read('content/profile.json')
-        projects = build.read('content/projects.json')
-        stack = build.read('content/stack.json')
-        readme = build.build_readme(profile, projects, stack, posts, False)
-
-        self.assertIn('Vigilant', readme)
-        self.assertNotIn('vigilant', without_approved_vigilant_rows(readme).casefold())
-
-        url, title = PUBLIC_VIGILANT_ARTICLES[0]
-        _, _, tail = readme.partition(BLOG_START)
-        writing, _, _ = tail.partition(BLOG_END)
-        for case, candidate in (
-            ('outside writing', readme + writing),
-            ('unapproved link', readme.replace(url, 'https://example.com/unapproved')),
-            ('unapproved title', readme.replace(title, 'Vigilant private repository')),
-            ('missing closing marker', readme.replace(BLOG_END, '')),
-        ):
-            with self.subTest(case=case):
-                self.assertIn('vigilant', without_approved_vigilant_rows(candidate).casefold())
 
     def test_featured_projects_assets(self):
         """Featured projects must have valid 1160px SVGs, verified copy, and standalone visuals."""
@@ -186,7 +159,7 @@ class EngineeringFocusAssetTests(unittest.TestCase):
         flagship = projects_data['flagship']
         self.assertEqual(len(flagship), 4)
 
-        expected_slugs = ['architecture-as-memory', 'promptnova', 'contractgraph', 'credflow']
+        expected_slugs = ['portfolio', 'vigilant', 'orchestrix', 'contractgraph']
         self.assertEqual([p['slug'] for p in flagship], expected_slugs)
 
         for p in flagship:
@@ -196,16 +169,17 @@ class EngineeringFocusAssetTests(unittest.TestCase):
             self.assertTrue(dark_file.is_file(), f'Missing {dark_file}')
             self.assertTrue(light_file.is_file(), f'Missing {light_file}')
 
+            expected_cta = p.get('cta_label', 'View on GitHub ↗')
             for f in [dark_file, light_file]:
                 root = ET.parse(f).getroot()
                 self.assertEqual(root.attrib.get('width'), '1160')
                 self.assertEqual(root.attrib.get('height'), '216')
                 content = f.read_text(encoding='utf-8')
-                self.assertIn('View on GitHub ↗', content)
+                self.assertIn(expected_cta, content)
                 self.assertIn(p['name'], content)
 
         # Standalone visuals
-        for vis_name in ['aam-topology', 'promptnova-workflow', 'contractgraph-dag', 'credflow-collections']:
+        for vis_name in ['portfolio-delivery', 'vigilant-model-routing', 'orchestrix-order-saga', 'contractgraph-dag']:
             vis_dark = ROOT / 'assets' / 'projects' / 'visuals' / f'{vis_name}.svg'
             vis_light = ROOT / 'assets' / 'projects' / 'visuals' / f'{vis_name}-light.svg'
             self.assertTrue(vis_dark.is_file(), f'Missing {vis_dark}')

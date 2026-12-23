@@ -39,6 +39,7 @@ try:
         terminal_footer,
     )
     from contractgraph_visual import graph_svg
+    from featured_project_visuals import VISUAL_FILENAMES, project_visual
     from contribution_metrics import compute_metrics
 except ModuleNotFoundError:
     from scripts.graphics import (
@@ -62,6 +63,7 @@ except ModuleNotFoundError:
         terminal_footer,
     )
     from scripts.contractgraph_visual import graph_svg
+    from scripts.featured_project_visuals import VISUAL_FILENAMES, project_visual
     from scripts.contribution_metrics import compute_metrics
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -538,6 +540,9 @@ def build(theme_override=None, save=False):
         write(f'assets/projects/featured/{slug}-light.svg', light_card)
 
     # Standalone Architecture & Workflow Visualizations
+    for slug, filename in VISUAL_FILENAMES.items():
+        write(f'assets/projects/visuals/{filename}.svg', project_visual(slug, theme, is_light=False))
+        write(f'assets/projects/visuals/{filename}-light.svg', project_visual(slug, theme, is_light=True))
     write('assets/projects/visuals/aam-topology.svg', visual_aam(theme, is_light=False, standalone=True))
     write('assets/projects/visuals/aam-topology-light.svg', visual_aam(theme, is_light=True, standalone=True))
     write('assets/projects/visuals/promptnova-workflow.svg', visual_promptnova(theme, is_light=False, standalone=True))
