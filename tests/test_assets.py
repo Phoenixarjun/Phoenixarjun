@@ -104,13 +104,13 @@ class EngineeringFocusAssetTests(unittest.TestCase):
         self.assertIn('Software Engineer @ Prodapt', hero_static)
         self.assertIn('AI Systems Engineer', hero_static)
 
-        self.assertIn('Architecture-as-Memory', readme)
-        self.assertIn('PromptNova', readme)
-        self.assertIn('CredFlow', readme)
+        self.assertIn('NareshBA.dev — Portfolio', readme)
+        self.assertIn('VIGILANT', readme)
+        self.assertIn('Orchestrix', readme)
+        self.assertIn('ContractGraph', readme)
         self.assertIn('Agent Toolkit', readme)
 
         # No unreleased / private project reveals
-        self.assertNotIn('Vigilant', readme)
         self.assertNotIn('AIVON', readme)
 
     def test_featured_projects_assets(self):
@@ -119,7 +119,7 @@ class EngineeringFocusAssetTests(unittest.TestCase):
         flagship = projects_data['flagship']
         self.assertEqual(len(flagship), 4)
 
-        expected_slugs = ['architecture-as-memory', 'promptnova', 'contractgraph', 'credflow']
+        expected_slugs = ['portfolio', 'vigilant', 'orchestrix', 'contractgraph']
         self.assertEqual([p['slug'] for p in flagship], expected_slugs)
 
         for p in flagship:
@@ -129,16 +129,17 @@ class EngineeringFocusAssetTests(unittest.TestCase):
             self.assertTrue(dark_file.is_file(), f'Missing {dark_file}')
             self.assertTrue(light_file.is_file(), f'Missing {light_file}')
 
+            expected_cta = p.get('cta_label', 'View on GitHub ↗')
             for f in [dark_file, light_file]:
                 root = ET.parse(f).getroot()
                 self.assertEqual(root.attrib.get('width'), '1160')
                 self.assertEqual(root.attrib.get('height'), '216')
                 content = f.read_text(encoding='utf-8')
-                self.assertIn('View on GitHub ↗', content)
+                self.assertIn(expected_cta, content)
                 self.assertIn(p['name'], content)
 
         # Standalone visuals
-        for vis_name in ['aam-topology', 'promptnova-workflow', 'contractgraph-dag', 'credflow-collections']:
+        for vis_name in ['portfolio-delivery', 'vigilant-model-routing', 'orchestrix-order-saga', 'contractgraph-dag']:
             vis_dark = ROOT / 'assets' / 'projects' / 'visuals' / f'{vis_name}.svg'
             vis_light = ROOT / 'assets' / 'projects' / 'visuals' / f'{vis_name}-light.svg'
             self.assertTrue(vis_dark.is_file(), f'Missing {vis_dark}')
